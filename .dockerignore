@@ -1,0 +1,7 @@
+# Data is mounted at runtime and holds tracker and qBittorrent passwords, so it stays out
+# of the image; it also changes on every run, which would give every rebuild a new image.
+.git
+db
+torrents
+config.php
+laststart.txt
